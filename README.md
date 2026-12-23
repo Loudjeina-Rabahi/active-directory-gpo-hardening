@@ -1,7 +1,8 @@
 # Lab 04: Active Directory Domain Deployment & Group Policy Hardening
-![Platform](https://shields.io)
-![Automation](https://shields.io)
-![Focus](https://shields.io)
+![Platform](img.shields.io/badge/Platform-Windows%20Server%202022-0078D6?style=for-the-badge)
+![Automation](img.shields.io/badge/Automation-PowerShell%20%26%20GPO-008080?style=for-the-badge)
+![Focus](img.shields.io/badge/Focus-AD%20Hardening%20%26%20MITRE-6A0DAD?style=for-the-badge)
+
 
 
 ## Overview
