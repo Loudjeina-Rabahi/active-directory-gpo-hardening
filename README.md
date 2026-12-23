@@ -3,6 +3,7 @@
 ![Automation](https://shields.io)
 ![Focus](https://shields.io)
 
+
 ## Overview
 This lab demonstrates the end-to-end deployment, automation, and security hardening of an enterprise **Active Directory (AD)** environment using **Windows Server 2022** and **Windows 10** inside an isolated virtual network. 
 
